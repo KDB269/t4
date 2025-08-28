@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Fundamentals Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mastering JavaScript Fundamentals 🚀</h1>
+    <p>Explore variables, conditionals, functions, loops, and DOM interactions!</p>
+  </header>
+
+  <main>
+    <!-- Part 1: Variables & Conditionals -->
+    <section>
+      <h2>Part 1: Basics</h2>
+      <label for="ageInput">Enter your age: </label>
+      <input type="number" id="ageInput" placeholder="Enter age">
+      <button id="checkAgeBtn">Check Eligibility</button>
+      <p id="ageResult"></p>
+    </section>
+
+    <!-- Part 2: Functions -->
+    <section>
+      <h2>Part 2: Functions</h2>
+      <label for="num1">Number 1: </label>
+      <input type="number" id="num1">
+      <label for="num2">Number 2: </label>
+      <input type="number" id="num2">
+      <button id="sumBtn">Calculate Sum</button>
+      <p id="sumResult"></p>
+
+      <button id="toggleMessageBtn">Toggle Message</button>
+      <p id="toggleMessage" class="hidden">🎉 This is a toggled message!</p>
+    </section>
+
+    <!-- Part 3: Loops -->
+    <section>
+      <h2>Part 3: Loops</h2>
+      <button id="countdownBtn">Start Countdown</button>
+      <p id="countdownResult"></p>
+
+      <button id="listNamesBtn">Show Names</button>
+      <ul id="namesList"></ul>
+    </section>
+
+    <!-- Part 4: DOM Manipulation -->
+    <section>
+      <h2>Part 4: DOM Interactions</h2>
+      <button id="changeColorBtn">Change Background Color</button>
+      <button id="addItemBtn">Add New Item</button>
+      <ul id="dynamicList">
+        <li>Item 1</li>
+        <li>Item 2</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 JavaScript Fundamentals Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+2
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+  color: #333;
+}
+
+header, footer {
+  background: #007BFF;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+  padding: 15px;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: none;
+  background: #007BFF;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.hidden {
+  display: none;
+}
+3
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+  color: #333;
+}
+
+header, footer {
+  background: #007BFF;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+  padding: 15px;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: none;
+  background: #007BFF;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.hidden {
+  display: none;
+}
+
